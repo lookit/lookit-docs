@@ -397,6 +397,7 @@ List of tutorial participants
    - Aathira Suresh (University of Texas at Dallas)
    - Quanhui Lin (Tufts University)
    - Noemi Nava Romero (University of Texas at Dallas)
+   - Avery Merrill (Brown University) 
 
 Checking for and creating issues on Github
 -------------------------------------------
