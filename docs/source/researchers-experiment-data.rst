@@ -383,8 +383,10 @@ Starting on January 1, 2027, the :ref:`Individual Responses table <using_the_ind
 
 Hover your mouse over this column to see the date when a response is expected to settle. You can sort the table by this column to bring the responses that will settle soonest to the top of the table, and filter the table using the "Settled" / "Not settled" drop-down options at the bottom of the column.
 
+For internal studies, if you have any tallied responses that are still awaiting consent review, you will also see a blue info box at the top of the page. This box tells you how many of these responses there are and when the first of them will settle (see :ref:`Responses with pending consent <tally_settlement_pending_consent>`).
+
 .. image:: _static/img/individual_responses.png
-    :alt: Individual responses table showing the Tally Settlement column, with some responses settled and others showing the number of days left until they settle.
+    :alt: Individual Responses page with an info box about a tallied response that is awaiting consent review, and the table showing the Tally Settlement column, with some responses settled and others showing the number of days left until they settle.
 
 When you select a settled response, the "Tallied response status" box beneath the table will show a message that the tallied status of this response has settled and can no longer be changed, instead of the "Change tallied status of this response" button.
 
