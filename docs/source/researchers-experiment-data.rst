@@ -374,6 +374,34 @@ A response's settled status is final, and it determines whether that response us
 
 These responses never settle, so you can change their tallied status at any time. Their tallied status does not affect your lab's fees or points. It only affects the progress toward your study's :ref:`response limit <response_limit>`, if you have set one.
 
+**Tally Settlement column**
+
+Starting on January 1, 2027, the :ref:`Individual Responses table <using_the_ind_responses_table>` will have a **Tally Settlement** column, which shows how much time is left to change the tallied status of each response. This is the second column in the table, and it does not have a heading.
+
+- If the response has **not settled yet**, you will see an open lock icon and the number of days left until it settles. If the response will settle tonight, you will see "<1 day". When there are fewer than 3 days left, this text is highlighted in bold amber, so that you can easily find the responses that need your attention soon.
+- If the response **has settled**, you will see a closed lock icon.
+- If there is **no time limit**, you will see a dash. This applies to responses created before January 1, 2027, which never settle, and preview responses, which are never tallied.
+
+Hover your mouse over this column to see the date when a response is expected to settle. You can sort the table by this column to bring the responses that will settle soonest to the top of the table, and filter the table using the "Settled" / "Not settled" drop-down options at the bottom of the column.
+
+.. image:: _static/img/individual_responses.png
+    :alt: Individual responses table showing the Tally Settlement column, with some responses settled and others showing the number of days left until they settle.
+
+When you select a settled response, the "Tallied response status" box beneath the table will show a message that the tallied status of this response has settled and can no longer be changed, instead of the "Change tallied status of this response" button.
+
+.. image:: _static/img/tallied_settled.png
+    :alt: Tallied response status box for a settled response, with a message that the tallied status can no longer be changed.
+
+.. _tally_settlement_pending_consent:
+
+**Responses with pending consent (internal studies)**
+
+For internal studies, responses only appear in the Individual Responses table once you have accepted their consent in the :ref:`Consent Manager <coding-consent>`. However, responses that are still waiting for a consent ruling are counted as tallied (as long as they meet the other criteria), and if a response's consent is still pending when it settles, **it will settle as tallied**. This means that it's important to review consent for all responses within 2 weeks, so that any responses with rejected consent are untallied before they settle.
+
+If your study has any unsettled responses that are counted as tallied and are still waiting for a consent ruling, you will see a message at the top of the Individual Responses page, telling you how many of these responses there are and when the first of them will settle. This message turns yellow when there are fewer than 3 days left before the first of these responses settles. Click the "Review consent" link in this message to go to the Consent Manager.
+
+The number of responses with pending consent is also shown at the top left of the Individual Responses page. Click the "See consent manager" button to review them. The Consent Manager shows you how your ruling will affect each response's tallied status (see :ref:`Consent rulings and tallied status <consent_tallied_status>`).
+
 .. _tallied_external:
 
 Tallied status for external studies

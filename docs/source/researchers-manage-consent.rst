@@ -57,6 +57,35 @@ Consent rulings can be changed after an initial ruling is made; for instance, yo
 
 The most recent consent ruling, the time of that ruling, any comment, and the name of the researcher who made the ruling, will be included in the JSON/CSV data for this response.
 
+.. _consent_tallied_status:
+
+-----------------------------------
+Consent rulings and tallied status
+-----------------------------------
+
+In the response list, each non-preview response shows whether it is currently :ref:`tallied or untallied <tallied_response_status>`, with a note about how your consent ruling will affect this:
+
+- **Tallied**: Rejecting the consent will automatically mark the response as untallied.
+- **Not tallied, because the consent was rejected**: Accepting the consent, or reverting it to pending, will automatically mark the response as tallied.
+- **Not tallied, because the response is incomplete or the child was ineligible**: The response will not be tallied automatically, regardless of your consent ruling. If you accept the consent, you can still :ref:`change the tallied status yourself <changing_tallied_status>` on the Individual Responses page, as long as the response has not settled.
+- **Marked as tallied or untallied by a researcher**: Changing the consent ruling will not change the tallied status.
+
+For responses created on or after **January 1, 2027**, the response list also shows whether the tallied status has :ref:`settled <tally_settlement>`:
+
+- **Not settled yet**: You will see an open lock icon, the date when the response is expected to settle, and the number of days left, e.g. "Settles Jan. 20 (5 days)". When there are fewer than 3 days left, this text is highlighted in bold amber. Your consent ruling can affect the tallied status until the response settles.
+- **Settled**: You will see a closed lock icon and the word "Settled", with a note that changing the consent ruling will not change the tallied status. You can still change the consent ruling, and it will be saved.
+
+.. SCREENSHOT TODO: Consent Manager response list showing the tallied status and note for a few
+   responses (e.g. one tallied, one not tallied because it's incomplete), including one that has
+   settled and one that shows the date when it will settle.
+
+.. image:: _static/img/consent_manager_tallied_status.png
+    :alt: Response list on the Consent Manager page, showing the tallied status of each response, whether it has settled, and a note about how a consent ruling will affect it.
+    :align: center
+    :width: 40%
+
+When you select a response, the 'Session Data' area at the bottom of the page also shows whether the response would be tallied if its consent is accepted or pending, along with whether the response is complete, eligible, withdrawn, and/or a preview. If the response has settled, or a researcher has changed its tallied status, then this shows the current status and the reason, e.g. "Tallied (settled)" or "Not tallied (researcher override)".
+
 .. note::
 
    Responses with pending consent judgments are counted as :ref:`tallied <tallied_response_status>` (assuming they meet all other tally criteria). That is, a response with pending consent will be treated as though it will be accepted. This means:
