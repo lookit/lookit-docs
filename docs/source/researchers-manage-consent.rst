@@ -78,8 +78,7 @@ For responses created on or after **January 1, 2027**, the response list also sh
 .. SCREENSHOT TODO: Consent Manager response list showing the tallied status and note for a few
    responses (e.g. one tallied, one not tallied because it's incomplete), including one that has
    settled and one that shows the date when it will settle.
-
-.. image:: _static/img/consent_manager_tallied_status.png
+    .. image:: _static/img/consent_manager_tallied_status.png
     :alt: Response list on the Consent Manager page, showing the tallied status of each response, whether it has settled, and a note about how a consent ruling will affect it.
     :align: center
     :width: 40%

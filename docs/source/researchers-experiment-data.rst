@@ -353,8 +353,7 @@ To see the total number of tallied and untallied responses for your study, click
 
 .. SCREENSHOT TODO: Response Count Summary page, ideally for an internal study that has some
    responses with pending consent.
-
-.. image:: _static/img/response_count_summary.png
+    .. image:: _static/img/response_count_summary.png
     :alt: Response Count Summary page showing the total number of tallied and untallied responses for a study.
 
 .. _tally_settlement:
@@ -434,8 +433,7 @@ If you find out about a no-show or spam participant before the response settles,
 
 .. SCREENSHOT TODO: Individual Responses table for an external, synchronous study, showing a
    mix of tallied/untallied responses, and the Session Status column being used to track which responses resulted in a scheduled session.
-
-.. image:: _static/img/individual_responses_external_sync_tallied.png
+    .. image:: _static/img/individual_responses_external_sync_tallied.png
     :alt: Individual responses table for a scheduled external study, showing tallied and untallied responses alongside the Session Status column.
 
 .. _tallied_problems:
