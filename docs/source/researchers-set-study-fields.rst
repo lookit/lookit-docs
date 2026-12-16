@@ -438,7 +438,7 @@ Responses to external studies are tallied based only on the criteria above. For 
 - It contains a consent frame
 - Its most recent consent ruling is accepted or pending (not rejected)
 
-You can override the automatic tallied/untallied status for any individual response on the :ref:`Individual Responses <individual_responses>` page, for up to 2 weeks after the response was created (see :ref:`The 2-week window for changing tallied status <tally_settlement>`). If the study's tallied response count later drops back below the limit (e.g. because a response was changed from tallied to untallied), the study will **not** automatically re-start - you will need to re-start the study manually if you want data collection to continue.
+You can override the automatic tallied/untallied status for any individual response on the :ref:`Individual Responses <individual_responses>` page. For responses created on or after January 1, 2027, you will have 2 weeks after the response was created to do this (see :ref:`The 2-week window for changing tallied status <tally_settlement>`). If the study's tallied response count later drops back below the limit (e.g. because a response was changed from tallied to untallied), the study will **not** automatically re-start - you will need to re-start the study manually if you want data collection to continue.
 
 =============================
 Experiment Type

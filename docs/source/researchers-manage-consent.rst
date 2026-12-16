@@ -64,6 +64,14 @@ The most recent consent ruling, the time of that ruling, any comment, and the na
    - If a pending consent is **rejected**, the study's tallied response count may **decrease**
    - If a rejected consent is changed back to **pending or accepted**, the study's tallied response count may **increase**
 
+   The tallied response count is used to determine how many points your study uses, and to track progress toward your study's :ref:`response limit <response_limit>` (if you have set one).
+
+.. important::
+
+   For responses created on or after **January 1, 2027**, consent rulings only change a response's tallied status if they are made within **2 weeks** of the response being created. After that, the response's tallied status is :ref:`settled <tally_settlement>` and can no longer be changed. If a response's consent is still pending when it settles, it will settle as **tallied**, and rejecting its consent later on will not untally it.
+
+   Make sure to check the Consent Manager regularly and review consent for all responses within 2 weeks (see :ref:`Responses with pending consent <tally_settlement_pending_consent>`).
+
 ----------------------------------------------
 Managing responses that use survey consent
 ----------------------------------------------

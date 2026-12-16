@@ -119,7 +119,7 @@ If your study is set as **discoverable** (one of the checkboxes on the "Edit stu
 
 .. note::
     
-    If you set a :ref:`Response Limit <response_limit>` for your study and it has reached the limit, then you will not be able to re-start your study until the number of tallied responses is below the limit. First, make sure that you have reviewed all existing responses to ensure that they should be tallied, and handled all pending consents (if the study is internal), as this may open up slots. Then, if the number of tallied responses is still at/over the limit, you can increase the response limit in the Study Ad and start the study again. Changing the response limit for an approved study will NOT trigger an automatic rejection.
+    If you set a :ref:`Response Limit <response_limit>` for your study and it has reached the limit, then you will not be able to re-start your study until the number of tallied responses is below the limit. First, make sure that you have reviewed all existing responses to ensure that they should be tallied, and handled all pending consents (if the study is internal), as this may open up slots. Remember that you can only change the tallied status of responses that have not settled yet (see :ref:`The 2-week window for changing tallied status <tally_settlement>`). Then, if the number of tallied responses is still at/over the limit, you can increase the response limit in the Study Ad and start the study again. Changing the response limit for an approved study will NOT trigger an automatic rejection.
 
 ===============================================
 Study ad page

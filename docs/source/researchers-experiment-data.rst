@@ -277,9 +277,39 @@ After you click Update to save the change, a small notification at the bottom of
 .. image:: _static/img/individual_responses_tally_change_confirmation.png
     :alt: Notifications for tally status change.
 
-.. note::
+You can change the tallied status of a response any number of times until it settles.
 
-    If for some reason a tallied status update fails, try refreshing the page to make sure that the data on the page is up-to-date, and then try making the change again. You can change the tallied status of a response any number of times.
+.. _response_count_summary:
+
+Response Count Summary
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+To see the total number of tallied and untallied responses for your study, click 'View Responses' on your study page and then click the 'Response Count Summary' tab. Preview responses are not included in these totals. For internal studies, the numbers in parentheses show how many of the responses are still waiting for a consent ruling. This page also lists the criteria that are used to tally responses automatically for your study type.
+
+.. SCREENSHOT TODO: Response Count Summary page, ideally for an internal study that has some
+   responses with pending consent.
+
+.. image:: _static/img/response_count_summary.png
+    :alt: Response Count Summary page showing the total number of tallied and untallied responses for a study.
+
+.. _tally_settlement:
+
+The 2-week window for changing tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For responses created on or after **January 1, 2027**, you can change the tallied status for **14 days (2 weeks)** after the response was created. Once this window has closed, the response's tallied status is **settled** overnight. The first responses will settle on January 15, 2027. A settled response:
+
+- Keeps the tallied/untallied status that it had when it settled, whether that status was set automatically or by a researcher.
+- Can no longer have its tallied status changed by researchers.
+- Will not change its tallied status for any other reason. For instance, if you make a consent ruling for a response after it has settled, the consent ruling will be saved, but it will not change the response's tallied status.
+
+A response's settled status is final, and it determines whether that response uses points from your lab's point bank. The 2-week window gives you time to review your responses and correct their tallied status, while making sure that the number of points that your lab has used doesn't keep changing long after the sessions took place.
+
+To find the responses that will settle soonest, use the "Date" and "Time Elapsed" columns in the :ref:`Individual Responses table <using_the_ind_responses_table>`, which show when each response was created. You can sort by either column. If you try to change the tallied status of a response that has settled, you will see an error message and the change will not be saved.
+
+**Responses created before January 1, 2027**
+
+These responses never settle, so you can change their tallied status at any time. Their tallied status does not affect your lab's fees or points. It only affects the progress toward your study's :ref:`response limit <response_limit>`, if you have set one.
 
 .. _leaving_feedback:
 
