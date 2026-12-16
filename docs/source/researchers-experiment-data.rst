@@ -215,7 +215,7 @@ Using the Individual Responses table
 The table contains the following information about each response:
 
 - **Tallied/preview status**: (First column, no heading). "P" for preview responses. All other responses show either a green checkmark (tallied) or red X (untallied). See :ref:`Tallied and untallied responses <tallied_response_status>`.
-- **Tally Settlement**: How many days are left to change the response's tallied status, or "Settled" if it can no longer be changed. See :ref:`The 2-week window for changing tallied status <tally_settlement>`.
+- **Tally Settlement**: (Second column, no heading). An open lock icon and the number of days left to change the response's tallied status, or a closed lock icon if it can no longer be changed. This column will appear starting on January 1, 2027. See :ref:`The 2-week window for changing tallied status <tally_settlement>`.
 - **Child ID**: Child's hashed (study-specific) ID and first name.
 - **Response ID**
 - **Date**: The date/time when the response was first created, in Coordinated Universal Time (UTC).
