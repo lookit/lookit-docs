@@ -327,6 +327,11 @@ When you select a response row, a **"Tallied response status"** box appears bene
 .. image:: _static/img/individual_responses_tallied_details.png
     :alt: Tallied response status box beneath the Individual Responses table, showing criteria breakdown and override status.
 
+Preview responses are never tallied, and their tallied status can't be changed.
+
+.. image:: _static/img/preview_not_tallied.png
+    :alt: Tallied response status box for a preview response, with a message that preview responses aren't tallied.
+
 To change the tallied/untallied status for the selected response, click the **"Change tallied status of this response"** button in this box. You will see a pop-up box asking you to confirm the change. The pop-up contents will vary depending on whether the study is internal or external, and whether you are changing to tallied or untallied.
 
 .. image:: _static/img/individual_responses_change_to_untallied.png
