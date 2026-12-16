@@ -323,9 +323,10 @@ When you select a response row, a **"Tallied response status"** box appears bene
 
 - Whether the response meets each individual criterion for being tallied (see :ref:`Which responses are tallied? <tallied_criteria>`).
 - Whether a researcher has manually overridden the automatically-determined tallied/untallied status for this response.
+- Whether or not the tally status of the response can still be changed.
 
-.. image:: _static/img/individual_responses_tallied_details.png
-    :alt: Tallied response status box beneath the Individual Responses table, showing criteria breakdown and override status.
+.. image:: _static/img/tallied_not_settled.png
+    :alt: Tallied response status box beneath the Individual Responses table, showing criteria breakdown, override status, and whether the tally status can still be changed.
 
 Preview responses are never tallied, and their tallied status can't be changed.
 
