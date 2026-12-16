@@ -354,6 +354,22 @@ If you find out about a no-show or spam participant before the response settles,
 .. image:: _static/img/individual_responses_external_sync_tallied.png
     :alt: Individual responses table for a scheduled external study, showing tallied and untallied responses alongside the Session Status column.
 
+.. _tallied_problems:
+
+Problems or concerns about tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If a tallied status update fails, try refreshing the page to make sure that the data on the page is up-to-date, and then try making the change again.
+
+If you think that a response has settled with the wrong tallied status, please contact staff in the #tech-support channel on Slack or email support@childrenhelpingscience.com. For instance, this might happen if:
+
+- A family did not attend a scheduled session that took place more than 2 weeks after they clicked the "Schedule a time to participate" button.
+- You confirmed that a participant was a spam or fraudulent participant after their response had already settled.
+- A response settled before you were able to make a consent ruling.
+
+Please include your study name, the response ID(s), and a brief explanation of why the tallied status should be changed. CHS staff will review your request.
+
+You are also welcome to contact us on Slack or by email if you have any other questions or concerns about tallied status, points, or the 2-week window for changing tallied status.
 
 Structure of JSON response data
 -----------------------------------
