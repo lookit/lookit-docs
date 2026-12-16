@@ -48,7 +48,9 @@ On this page, you can also view and edit study status, view and manage researche
 .. image:: _static/img/study_detail.png
     :alt: Study detail page
 
-If you've set a :ref:`Response Limit <response_limit>` for your study, then you will also see a progress bar under the study link on the study details page. This shows the current number of tallied responses out of the maximum.
+.. _study_detail_progress_bar:
+
+If you've set a :ref:`Response Limit <response_limit>` for your study, then you will also see a progress bar under the study link on the study details page. This shows the current number of :ref:`tallied responses <tallied_response_status>` out of the maximum.
 
 .. image:: _static/img/study_detail_tallied.png
     :alt: Tallied response count on the study detail page

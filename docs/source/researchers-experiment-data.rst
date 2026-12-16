@@ -180,7 +180,7 @@ Viewing individual study responses
 
 To inspect single responses to your study, navigate to your study and click 'View Responses,' then click the 'Individual Responses' tab. You must have permission to view this study's responses, which means you must have a Study admin, researcher, or analysis role. (If you can view preview responses, you will be able to access this same page, but only preview data will be included.)
 
-Responses only show up in this view once you have confirmed that the participant provided informed consent to participate using the Consent Manager. Both preview and real responses will show up here (depending on your permissions), but preview responses are marked with a "P". If the study has a :ref:`response limit <response_limit>` set, each non-preview response will also show a green checkmark (tallied) or red X (untallied) in the same left-hand column.
+Responses only show up in this view once you have confirmed that the participant provided informed consent to participate using the Consent Manager. Both preview and real responses will show up here (depending on your permissions), but preview responses are marked with a "P". Each non-preview response will also show a green checkmark (tallied) or red X (untallied) in the same left-hand column (see :ref:`Tallied and untallied responses <tallied_response_status>`).
 
 At the top left of the page, you will see information about the number of responses that are available (approved consent), with rejected consent, and that are pending consent judgement. There is also a link to the :ref:`Consent Manager page <coding-consent>` for your study.
 
@@ -212,8 +212,10 @@ The "Download response" box allows you to download the data from that particular
 Using the Individual Responses table
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The table contains the following information about each response: 
+The table contains the following information about each response:
 
+- **Tallied/preview status**: (First column, no heading). "P" for preview responses. All other responses show either a green checkmark (tallied) or red X (untallied). See :ref:`Tallied and untallied responses <tallied_response_status>`.
+- **Tally Settlement**: How many days are left to change the response's tallied status, or "Settled" if it can no longer be changed. See :ref:`The 2-week window for changing tallied status <tally_settlement>`.
 - **Child ID**: Child's hashed (study-specific) ID and first name.
 - **Response ID**
 - **Date**: The date/time when the response was first created, in Coordinated Universal Time (UTC).
@@ -231,7 +233,7 @@ The last three columns in the list above ("Payment Status", "Session Status", "S
 
 The "Search" bar at the top-right of the table will search *all* of the text values in the table, including dates/times and drop-down values, and display any rows that contain a match. The search is case-insensitive and will match partial strings. For example, searching for "john" will match "John", "john", "Johnson", etc.
 
-You may want to narrow down your search to a specific column. For most columns, you can filter the responses for specific values using the input boxes at the bottom of the column. For "Child ID", "Response ID", and "Time Elapsed", you can start typing and the responses will be filtered based on any partial matches. For "Date", you can click on the empty box to bring up the built-in date range options, or enter a custom date range (select the "None" option to remove the filter). For "Exit Frame Status", "Payment Status", and "Session Status", you can filter using the drop-down options (select the first empty option in the drop-down to remove the filter).
+You may want to narrow down your search to a specific column. For most columns, you can filter the responses for specific values using the input boxes at the bottom of the column. For "Child ID", "Response ID", and "Time Elapsed", you can start typing and the responses will be filtered based on any partial matches. For "Date", you can click on the empty box to bring up the built-in date range options, or enter a custom date range (select the "None" option to remove the filter). For the tallied/preview status, "Tally Settlement", "Exit Frame Status", "Payment Status", "Session Status", and "Star" columns, you can filter using the drop-down options (select the first empty option in the drop-down to remove the filter).
 
 You can combine multiple search/filters, and they will continue to be applied until you delete or un-select them. The text below the table that tells you your total number of responses will also remind you whenever you are searching/filtering your responses.
 
@@ -240,7 +242,7 @@ You can combine multiple search/filters, and they will continue to be applied un
 
 Similarly, the :ref:`box above the table <box_above_ind_resp_table>` will remind you which response is currently selected. This is useful since the selected response might not be visible if you have searched/filtered the responses.
 
-There is no way to search on or filter for Preview status or Star column values. However, you can sort the table according to these column values to get e.g. all of the Starred or preview responses at the top of the table.
+You can also sort the table according to the tallied/preview status and Star column values to get e.g. all of the starred or preview responses at the top of the table. Sorting by the "Tally Settlement" column puts the responses that will settle soonest at the top of the table.
 
 .. image:: _static/img/individual_responses_table_sorted.png
     :alt: Individual responses table sorting on the preview and star columns.
@@ -259,7 +261,7 @@ If your study has a :ref:`response limit <response_limit>` set, a green checkmar
 
 When you select a response row, a **"Tallied response status"** box appears beneath the table. Clicking on the tallied/untallied icon will cause the page to scroll down to this box. This box shows:
 
-- Whether the response meets each individual criterion for being tallied (see :ref:`Set a Response Limit <response_limit>` for the full list of criteria).
+- Whether the response meets each individual criterion for being tallied (see :ref:`Which responses are tallied? <tallied_criteria>`).
 - Whether a researcher has manually overridden the automatically-determined tallied/untallied status for this response.
 
 .. image:: _static/img/individual_responses_tallied_details.png
@@ -270,7 +272,7 @@ To change the tallied/untallied status for the selected response, click the **"C
 .. image:: _static/img/individual_responses_change_to_untallied.png
     :alt: Notifications for tally status change.
 
-After you click Update to save the change, a small notification at the bottom of the page will confirm the update, and both the icon in the response row and the tallied/untallied counts above the table will update to reflect the new status. If the change causes the study to reach its response limit (triggering an automatic pause) or causes the count to drop back below the limit, you will also see a notification about this.
+After you click Update to save the change, a small notification at the bottom of the page will confirm the update, and both the icon in the response row and the tallied/untallied counts above the table will update to reflect the new status. If your study has a response limit, and the change causes the study to reach its response limit (triggering an automatic pause) or causes the count to drop back below the limit, you will also see a notification about this.
 
 .. image:: _static/img/individual_responses_tally_change_confirmation.png
     :alt: Notifications for tally status change.

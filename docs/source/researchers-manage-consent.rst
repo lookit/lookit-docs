@@ -59,9 +59,9 @@ The most recent consent ruling, the time of that ruling, any comment, and the na
 
 .. note::
 
-   If your study has a :ref:`response limit <response_limit>` set, responses with pending consent judgments are counted as tallied (assuming they meet all other tally criteria) when calculating progress toward the limit. That is, a response with pending consent will be treated as though it will be accepted. This means:
+   Responses with pending consent judgments are counted as :ref:`tallied <tallied_response_status>` (assuming they meet all other tally criteria). That is, a response with pending consent will be treated as though it will be accepted. This means:
 
-   - If a pending consent is **rejected**, the study's tallied response count may **decrease** 
+   - If a pending consent is **rejected**, the study's tallied response count may **decrease**
    - If a rejected consent is changed back to **pending or accepted**, the study's tallied response count may **increase**
 
 ----------------------------------------------
