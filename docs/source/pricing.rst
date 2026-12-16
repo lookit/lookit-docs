@@ -157,7 +157,7 @@ Our system will also attempt to keep a correct tally of your sessions (for insta
 
 **Internal studies:** By default, we only tally sessions that are marked “complete”, i.e. the family got all the way to the end of the study. You might actually want to count some responses that missed only the final trial of the study, if these are sessions that you will compensate participants for and/or include in your overall total.  
 
-**External studies:** It is still the case that an external “session” is created every time a participant clicks on your link. Right now, you can reduce the number of sessions that are tallied for your study manually by comparing the CHS sessions against the session and child IDs captured by your scheduling software (or more fuzzily by comparing the timestamps.) In the future, we will aim to give you the ability to set up a webhook that will let CHS automatically tally participants only when they actually make an appointment at your link. 
+**External studies:** It is still the case that an external “session” is created every time a participant clicks on your link. Right now, you can reduce the number of sessions that are tallied for your study manually by comparing the CHS sessions against the session and child IDs captured by your scheduling software (or more fuzzily by comparing the timestamps.) For scheduled studies, this means un-tallying any sessions where the family clicked the link but did not schedule an appointment. You can read more about how to do this :ref:`here <tallied_external>`. In the future, we will aim to give you the ability to set up a webhook that will let CHS automatically tally participants only when they actually make an appointment at your link. 
 
 
 I need some examples!

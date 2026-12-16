@@ -182,7 +182,7 @@ To inspect single responses to your study, navigate to your study and click 'Vie
 
 Responses only show up in this view once you have confirmed that the participant provided informed consent to participate using the Consent Manager. Both preview and real responses will show up here (depending on your permissions), but preview responses are marked with a "P". Each non-preview response will also show a green checkmark (tallied) or red X (untallied) in the same left-hand column (see :ref:`Tallied and untallied responses <tallied_response_status>`).
 
-At the top left of the page, you will see information about the number of responses that are available (approved consent), with rejected consent, and that are pending consent judgement. There is also a link to the :ref:`Consent Manager page <coding-consent>` for your study.
+At the top left of the page, you will see information about the number of responses that are available (approved consent), with rejected consent, and that are pending consent judgement. There is also a link to the :ref:`Consent Manager page <coding-consent>` for your study. For external studies, you will only see the number of responses available. For all studies, this box also shows how many of these responses are tallied, with a link to the :ref:`Response Count Summary <response_count_summary>`.
 
 .. image:: _static/img/view_individual_responses_1.png
     :alt: View individual responses (top of page).
@@ -249,6 +249,13 @@ You can also sort the table according to the tallied/preview status and Star col
 
 Click on the column header to sort the table by that column. Clicking once will sort in ascending order, clicking again will sort in descending order, and clicking a third time will un-sort. The column that is currently sorted will have a small arrow next to the column name.
 
+.. _leaving_feedback:
+
+Leaving feedback
+~~~~~~~~~~~~~~~~~~~~
+
+On the "Individual Responses" page, you can leave feedback to participants. A lot of the motivation and reward families get from participating in research in person is the social interaction and knowledge that a real human appreciates their time and thinks their kid is super interesting. Feedback is essentially meant to approximate that from an online lab! Typically you might include a quick thanks-again, confirmation that everything worked ok (e.g., everything worked great, we can clearly see him looking right and left), some friendly personalized comment about the child/parent, and a response to any questions parents left in the exit survey. Families can see their feedback by going to Studies -> Past studies, but it is not emailed to them, so don't use this for anything where you really need to reach them (e.g., this is not a good way to send a gift card code!). 
+
 .. _tallied_response_status:
 
 Tallied response status
@@ -311,12 +318,41 @@ To find the responses that will settle soonest, use the "Date" and "Time Elapsed
 
 These responses never settle, so you can change their tallied status at any time. Their tallied status does not affect your lab's fees or points. It only affects the progress toward your study's :ref:`response limit <response_limit>`, if you have set one.
 
-.. _leaving_feedback:
+.. _tallied_external:
 
-Leaving feedback
-~~~~~~~~~~~~~~~~~~~~
+Tallied status for external studies
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-On the "Individual Responses" page, you can leave feedback to participants. A lot of the motivation and reward families get from participating in research in person is the social interaction and knowledge that a real human appreciates their time and thinks their kid is super interesting. Feedback is essentially meant to approximate that from an online lab! Typically you might include a quick thanks-again, confirmation that everything worked ok (e.g., everything worked great, we can clearly see him looking right and left), some friendly personalized comment about the child/parent, and a response to any questions parents left in the exit survey. Families can see their feedback by going to Studies -> Past studies, but it is not emailed to them, so don't use this for anything where you really need to reach them (e.g., this is not a good way to send a gift card code!). 
+For external studies, CHS creates a new response every time a family clicks the "Participate now" or "Schedule a time to participate" button for your study. CHS doesn't know what happens after the family leaves the CHS website, so all of these responses are tallied automatically (as long as the child is eligible). This means that **you will need to compare the responses on CHS with the records from your own study or scheduling platform**, and change any responses that did not result in a session to **untallied**.
+
+To make this easier, CHS adds the child's hashed ID and the response ID to your study URL when the family clicks the button (see :ref:`Study URL <study-url>`). If you capture these values on your study or scheduling platform, you can match each record on your platform with the corresponding CHS response. If you don't capture these values, you may be able to match your records with CHS responses based on the response dates/times instead (keep in mind that the "Date" column on CHS is shown in UTC).
+
+**Asynchronous (unmoderated) studies**
+
+If the family did not complete your study, you can change the response to **untallied**.
+
+**Synchronous (scheduled) studies**
+
+For scheduled studies, CHS creates a response when the family clicks the "Schedule a time to participate" button, whether or not they actually book an appointment. You should check which of these responses resulted in a scheduled session, and change the response to **untallied** if the family did not schedule a session. For instance, the family may have looked at your scheduling page and decided not to book a session, or they may have clicked the button more than once and only booked a single session.
+
+Because responses :ref:`settle 2 weeks after they are created <tally_settlement>`, you will often need to set the tallied status of a response *before* the scheduled session takes place. That's OK! For scheduled studies, the tallied status should reflect whether CHS successfully matched a participant with your study (i.e. the family scheduled a session), not what happened during the session itself. So a response that resulted in a scheduled session should stay tallied, even if the session doesn't go as planned (e.g. the child was fussy, there were technical problems, or you can't use the data in your analysis).
+
+The exceptions are:
+
+- **No-shows**: The family did not attend their scheduled session (and did not reschedule).
+- **Spam or fraudulent participants**: You have confirmed that the participant is not genuine (see :ref:`Spam prevention <spam_prevention>`).
+
+If you find out about a no-show or spam participant before the response settles, you can change it to **untallied** yourself. If the response has already settled, please contact us (see :ref:`Problems or concerns about tallied status <tallied_problems>`).
+
+.. tip::
+
+    You can use the optional :ref:`Session Status column <using_the_ind_responses_table>` to keep track of which responses resulted in a scheduled session. For example, you could mark each response as "Scheduled" once you have matched it with an appointment in your scheduling platform, and then filter the table to find responses with a blank Session Status that still need to be checked. Remember that the Session Status column is just for your own records: it does not change the tallied status of the response.
+
+.. SCREENSHOT TODO: Individual Responses table for an external, synchronous study, showing a
+   mix of tallied/untallied responses, and the Session Status column being used to track which responses resulted in a scheduled session.
+
+.. image:: _static/img/individual_responses_external_sync_tallied.png
+    :alt: Individual responses table for a scheduled external study, showing tallied and untallied responses alongside the Session Status column.
 
 
 Structure of JSON response data
