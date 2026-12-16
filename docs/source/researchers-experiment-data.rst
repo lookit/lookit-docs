@@ -258,10 +258,63 @@ On the "Individual Responses" page, you can leave feedback to participants. A lo
 
 .. _tallied_response_status:
 
-Tallied response status
-~~~~~~~~~~~~~~~~~~~~~~~
+Tallied and untallied responses
+-----------------------------------
 
-If your study has a :ref:`response limit <response_limit>` set, a green checkmark or red X will appear in the same table column as the preview indicator, showing whether each (non-preview) response is **tallied** or **untallied**. 
+Every non-preview response to your study is either **tallied** or **untallied**. A tallied response is one that counts as a "real" session on CHS. For example, a family who clicks into your study and then immediately leaves usually should not be tallied. This applies to all studies, whether or not you have set a :ref:`response limit <response_limit>`.
+
+The tallied status of your responses is used to:
+
+- **Determine which responses use points** from your lab's point bank, starting with responses created on January 1, 2027. Each tallied response uses 1 or 2 points (see :ref:`Pricing <pricing>` for details). Untallied responses do not use any points.
+- **Track progress toward your study's response limit**, if you have set one. When the number of tallied responses reaches the :ref:`response limit <response_limit>`, your study will be paused automatically.
+
+CHS sets the tallied status of each response automatically, based on the information that we have about it (see :ref:`Which responses are tallied? <tallied_criteria>`). You can change the tallied status of any individual response. For responses created on or after **January 1, 2027**, you will have **2 weeks** after the response was created to make any changes. After that, the tallied status is **settled** and can no longer be changed (see :ref:`The 2-week window for changing tallied status <tally_settlement>`).
+
+.. important::
+
+    Starting on January 1, 2027, make sure to check the tallied status of your responses regularly during data collection (for instance, once a week), so that you can make any changes before the responses settle.
+
+.. _tallied_criteria:
+
+Which responses are tallied?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A response is automatically tallied if:
+
+.. rst-class:: tallied-criteria-list
+
+- It is not a preview
+- The child is eligible
+
+Responses to external studies are automatically tallied based only on the criteria above. For internal studies (Lookit and jsPsych), a response must also meet these criteria in order to be tallied automatically:
+
+.. rst-class:: tallied-criteria-list
+
+- It is complete
+- It contains a consent frame
+- Its most recent consent ruling is accepted or pending (not rejected)
+
+These automatic criteria will not always get it right, so you may need to change the tallied status of some responses. In general, a response **should be tallied** if:
+
+- The correct child participated
+- The child was eligible for the study
+- The family participated in good faith (i.e. they are not a confirmed spam or fraudulent participant)
+
+This is true even if you are not able to use the response in your analysis, for instance because the child was fussy or there were technical problems.
+
+Here are some common reasons for changing a response's tallied status:
+
+- **Internal studies**: The family left during the final trial, so the response was not marked "complete" and was automatically untallied. If you will compensate the family and/or include this session in your sample, you can change the response to **tallied**.
+- **External, asynchronous studies**: The family did not complete your study. You can change the response to **untallied** (see :ref:`Tallied status for external studies <tallied_external>`).
+- **External, synchronous studies**: The family did not schedule a session. You can change the response to **untallied** (see :ref:`Tallied status for external studies <tallied_external>`).
+- **All studies**: The participant is a confirmed spam or fraudulent participant (see :ref:`Spam prevention <spam_prevention>`). You can change the response to **untallied**.
+
+.. _changing_tallied_status:
+
+Viewing and changing tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On the :ref:`Individual Responses <individual_responses>` page, a green checkmark or red X appears in the same table column as the preview indicator, showing whether each (non-preview) response is **tallied** or **untallied**.
 
 .. image:: _static/img/individual_responses_tallied_icons.png
     :alt: Individual responses table showing green checkmark (tallied) and red X (untallied) icons alongside the preview indicator.
