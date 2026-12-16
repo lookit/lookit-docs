@@ -312,8 +312,6 @@ For responses created on or after **January 1, 2027**, you can change the tallie
 
 A response's settled status is final, and it determines whether that response uses points from your lab's point bank. The 2-week window gives you time to review your responses and correct their tallied status, while making sure that the number of points that your lab has used doesn't keep changing long after the sessions took place.
 
-To find the responses that will settle soonest, use the "Date" and "Time Elapsed" columns in the :ref:`Individual Responses table <using_the_ind_responses_table>`, which show when each response was created. You can sort by either column. If you try to change the tallied status of a response that has settled, you will see an error message and the change will not be saved.
-
 **Responses created before January 1, 2027**
 
 These responses never settle, so you can change their tallied status at any time. Their tallied status does not affect your lab's fees or points. It only affects the progress toward your study's :ref:`response limit <response_limit>`, if you have set one.
