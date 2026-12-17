@@ -25,6 +25,8 @@ Viewing all study videos
 To view all video responses to your study from sessions with confirmed consent, click 'View Responses' from the study detail page and then click 'Videos'. 
 You can filter on video name.
 
+.. TO DO: update this screenshot with one containing the Response Summary tab
+
 .. image:: _static/img/attachments.png
     :alt: View all study videos
 
@@ -90,6 +92,8 @@ Viewing all study responses
 ------------------------------
 To view all of the responses to a study with confirmed consent, click 'View Responses' from the study detail page and then click 'All Responses.' You must have permission to view this study's responses, which means you must have a Study admin, researcher, or analysis role. (If you can view preview responses, you will be able to access this same page, but only preview data will be included.)
 
+.. TO DO: update this screenshot with one containing the Response Summary tab and tallied response count
+
 .. image:: _static/img/all_responses.png
     :alt: View all responses
     
@@ -103,6 +107,8 @@ Choosing what participant information to include
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To limit the potential for accidental disclosure of identifying information about your participants, it is best to limit what you even download to what you actually need. The checkboxes at the top allow you to decide what potentially-identifying information to include in the response data files. This also aids in developing a straightforward workflow for publishing your raw data, since you will need to avoid publishing names, birthdates (or information that can be used to calculate a birthdate), and global IDs.
+
+.. TO DO: update this screenshot with one containing the Response Summary tab and tallied response count
 
 .. image:: _static/img/all_responses_options.png
     :alt: Download options for all response data
@@ -194,7 +200,9 @@ The table contains information about all responses to your study. The box at the
 
 .. _box_above_ind_resp_table:
 
-When you click on a response row in the table, details about that response are updated in the box above the table as well as in the "Response details" box at the bottom-right of the page. The bottom-left the page contains options for downloading video and data from this particular response, and for viewing/creating feedback for the family (see section :ref:`"Leaving feedback" <leaving_feedback>`).
+When you click on a response row in the table, details about that response are updated in the box above the table as well as in the "Response details" box at the bottom-right of the page. The bottom-left the page shows information about the response's tally status, and contains options for downloading video and data from this particular response, and for viewing/creating feedback for the family (see section :ref:`"Leaving feedback" <leaving_feedback>`).
+
+.. TO DO: update this screenshot with one that (1) has the tallied status box and (2) has video files (from staging/production)
 
 .. image:: _static/img/view_individual_responses_3.png
     :alt: View individual responses table.
@@ -237,12 +245,16 @@ You may want to narrow down your search to a specific column. For most columns, 
 
 You can combine multiple search/filters, and they will continue to be applied until you delete or un-select them. The text below the table that tells you your total number of responses will also remind you whenever you are searching/filtering your responses.
 
+.. TO DO: update this screenshot with one containing all table columns and filters
+
 .. image:: _static/img/individual_responses_table_filtered.png
     :alt: Text beneath the individual responses table that says "Showing 1 to 8 of 8 entries (filtered from 40 total entries)."
 
 Similarly, the :ref:`box above the table <box_above_ind_resp_table>` will remind you which response is currently selected. This is useful since the selected response might not be visible if you have searched/filtered the responses.
 
 You can also sort the table according to the tallied/preview status and Star column values to get e.g. all of the starred or preview responses at the top of the table. Sorting by the "Tally Settlement" column puts the responses that will settle soonest at the top of the table.
+
+.. TO DO: update this screenshot with one that shows tally settlement column and sorting on tally settlement
 
 .. image:: _static/img/individual_responses_table_sorted.png
     :alt: Individual responses table sorting on the preview and star columns.
