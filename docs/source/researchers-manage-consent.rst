@@ -20,10 +20,14 @@ Managing consent rulings
 
 From your study detail page, click 'Review Consent' and you will be taken to the 'Consent Manager' view.
 
+.. TO DO: update this screenshot with one containing the tally status notes and updated Session Data tables
+
 .. image:: _static/img/consent_manager.png
     :alt: Consent manager image
     
 On the left, you will see a list of responses. By default the responses with 'Pending' consent status are displayed; you can use the dropdown menu at the top of this section to show 'Accepted' or 'Rejected' consent videos instead. Note that you may need to use the scroll bar on the right side of the list to see all of the responses listed.
+
+.. TO DO: update this screenshot with one containing the tally status notes (with non-preview, preview, and survey consent)
 
 .. image:: _static/img/consent_manager_response_list.png
     :alt: Response list on consent manager page
@@ -38,6 +42,8 @@ Making consent rulings
 
 When you click on any response in the list to the left, more information about that response will become visible on the page. First, any consent videos from that response are shown in the 'Videos' column, along with a comment box below where you can leave *internal* comments about the consent video(s) and reasons for your ruling. Second, a minimal summary of the response information is shown in the 'Session Data' area at the bottom of the page. This allows you to see certain bits of information that might be relevant to your ruling, such as whether the child is in the age range for the study, which trials they completed during the session, whether they completed the study (i.e. their response includes an exit-survey frame) and other IDs/demographics that are useful for reporting potential spam participants.
 
+.. TO DO: update this screenshot with one containing the tally status info and updated Session Data tables
+
 .. image:: _static/img/consent_manager_response_selected.png
     :alt: Consent manager page with a response selected
 
@@ -45,6 +51,8 @@ When you click on any response in the list to the left, more information about t
    It is possible, although rare, for there to be multiple consent videos associated with a single response. This would occur, for instance, when researchers are collecting both parental consent and child assent videos, which would be judged together. In these cases, you will see more than one number inside the arrow buttons below the video, and you can use the buttons to navigate across all consent videos for that session. Even with multiple videos, there will only be one comment allowed per session (since the comment box is intended for notes about the overall decision, rather than notes on individual videos).
 
 For each response session in your list, you should watch the video and decide whether it shows informed consent. You can choose to 'Accept' or 'Reject' a response by changing the value in that response's dropdown box. You can also add a comment about that response or consent decision, if desired, to keep track of any additional information. You can enter a comment without changing the consent ruling (e.g., to say "Emailed this family to confirm consent"). In general, you should 'accept' consent only when the consent video shows an adult reading the consent statement audibly (or signing in ASL), but see the `Terms of Use <https://childrenhelpingscience.com/termsofuse/>`_ for details. For instance, you may need to contact a family to :ref:`confirm consent by email <confirm_consent>`. If this happens, be sure to leave a comment stating where their consent can be found (e.g. "This participant confirmed their consent in an email sent to lab\@university.edu on MM/DD/YY.").
+
+.. TO DO: update this screenshot with one containing the tally status notes (with a comment)
 
 .. image:: _static/img/consent_manager_change_ruling.png
     :alt: Response list showing a comment and the dropdown consent ruling options
@@ -70,6 +78,14 @@ In the response list, each non-preview response shows whether it is currently :r
 - **Not tallied, because the response is incomplete or the child was ineligible**: The response will not be tallied automatically, regardless of your consent ruling. If you accept the consent, you can still :ref:`change the tallied status yourself <changing_tallied_status>` on the Individual Responses page, as long as the response has not settled.
 - **Marked as tallied or untallied by a researcher**: Changing the consent ruling will not change the tallied status.
 
+.. image:: _static/img/consent_manager_pending_tally_note.png
+    :alt: Pending response list on consent manager page with tally note
+    :width: 46%
+
+.. image:: _static/img/consent_manager_rejected_tally_note.png
+    :alt: Accepted response list on consent manager page with tally note
+    :width: 46%
+
 For responses created on or after **January 1, 2027**, the response list also shows whether the tallied status has :ref:`settled <tally_settlement>`:
 
 - **Not settled yet**: You will see an open lock icon, the date when the response is expected to settle, and the number of days left, e.g. "Settles Jan. 20 (5 days)". When there are fewer than 3 days left, this text is highlighted in bold amber. Your consent ruling can affect the tallied status until the response settles.
@@ -84,6 +100,21 @@ For responses created on or after **January 1, 2027**, the response list also sh
     :width: 40%
 
 When you select a response, the 'Session Data' area at the bottom of the page also shows whether the response would be tallied if its consent is accepted or pending, along with whether the response is complete, eligible, withdrawn, and/or a preview. If the response has settled, or a researcher has changed its tallied status, then this shows the current status and the reason, e.g. "Tallied (settled)" or "Not tallied (researcher override)".
+
+Example: Tallied response that has not settled yet.
+
+.. image:: _static/img/consent_manager_response_info_tallied.png
+    :alt: Session Data box for a tallied response, at the bottom of the Consent Manager page, with information about the response's tally status and criteria.
+    :align: center
+    :class: lookit-image-space-below
+
+
+Example: Response that is untallied due to being a preview.
+
+.. image:: _static/img/consent_manager_response_info_untallied.png
+    :alt: Session Data box for an untallied response, at the bottom of the Consent Manager page, with information about the response's tally status and criteria.
+    :align: center
+    :class: lookit-image-space-below
 
 .. note::
 
@@ -107,6 +138,8 @@ Managing responses that use survey consent
 In general, all studies on CHS should use video recordings for consent. However there may be studies that collect consent through survey-style questions - for instance, in rare cases when, for legal reasons, it is not possible to collect video consent. In internal Lookit and jsPsych studies, this is done using the ``survey-consent`` frame (Lookit) and the ``chsRecord.VideoConsentPlugin`` (jsPsych). 
 
 When a study uses survey questions for consent, researchers are still responsible for verifying that the family has actually consented by checking their answers to the consent question(s). On the Consent Manager page, any sessions in the response list that contain a ``survey-consent`` frame (Lookit) or ``chsRecord.VideoConsentPlugin`` (jsPsych) will be flagged with "[Survey consent]". When such a response is selected, a warning message will also appear at the top of the Video area. Depending on the study, there may or may not also be a consent video associated with the response session; if so then it will appear in the Video area, otherwise there will another warning message saying "No video found for this response".
+
+.. TO DO: update this screenshot with one containing the tally status notes (with survey consent warning)
 
 .. image:: _static/img/consent_manager_response_selected_survey_consent_no_video.png
     :alt: Response that contains survey consent questions and no video
