@@ -25,6 +25,8 @@ Viewing all study videos
 To view all video responses to your study from sessions with confirmed consent, click 'View Responses' from the study detail page and then click 'Videos'. 
 You can filter on video name.
 
+.. TO DO: update this screenshot with one containing the Response Summary tab
+
 .. image:: _static/img/attachments.png
     :alt: View all study videos
 
@@ -90,6 +92,8 @@ Viewing all study responses
 ------------------------------
 To view all of the responses to a study with confirmed consent, click 'View Responses' from the study detail page and then click 'All Responses.' You must have permission to view this study's responses, which means you must have a Study admin, researcher, or analysis role. (If you can view preview responses, you will be able to access this same page, but only preview data will be included.)
 
+.. TO DO: update this screenshot with one containing the Response Summary tab and tallied response count
+
 .. image:: _static/img/all_responses.png
     :alt: View all responses
     
@@ -103,6 +107,8 @@ Choosing what participant information to include
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To limit the potential for accidental disclosure of identifying information about your participants, it is best to limit what you even download to what you actually need. The checkboxes at the top allow you to decide what potentially-identifying information to include in the response data files. This also aids in developing a straightforward workflow for publishing your raw data, since you will need to avoid publishing names, birthdates (or information that can be used to calculate a birthdate), and global IDs.
+
+.. TO DO: update this screenshot with one containing the Response Summary tab and tallied response count
 
 .. image:: _static/img/all_responses_options.png
     :alt: Download options for all response data
@@ -180,9 +186,9 @@ Viewing individual study responses
 
 To inspect single responses to your study, navigate to your study and click 'View Responses,' then click the 'Individual Responses' tab. You must have permission to view this study's responses, which means you must have a Study admin, researcher, or analysis role. (If you can view preview responses, you will be able to access this same page, but only preview data will be included.)
 
-Responses only show up in this view once you have confirmed that the participant provided informed consent to participate using the Consent Manager. Both preview and real responses will show up here (depending on your permissions), but preview responses are marked with a "P". If the study has a :ref:`response limit <response_limit>` set, each non-preview response will also show a green checkmark (tallied) or red X (untallied) in the same left-hand column.
+Responses only show up in this view once you have confirmed that the participant provided informed consent to participate using the Consent Manager. Both preview and real responses will show up here (depending on your permissions), but preview responses are marked with a "P". Each non-preview response will also show a green checkmark (tallied) or red X (untallied) in the same left-hand column (see :ref:`Tallied and untallied responses <tallied_response_status>`).
 
-At the top left of the page, you will see information about the number of responses that are available (approved consent), with rejected consent, and that are pending consent judgement. There is also a link to the :ref:`Consent Manager page <coding-consent>` for your study.
+At the top left of the page, you will see information about the number of responses that are available (approved consent), with rejected consent, and that are pending consent judgement. There is also a link to the :ref:`Consent Manager page <coding-consent>` for your study. For external studies, you will only see the number of responses available. For all studies, this box also shows how many of these responses are tallied, with a link to the :ref:`Response Count Summary <response_count_summary>`.
 
 .. image:: _static/img/view_individual_responses_1.png
     :alt: View individual responses (top of page).
@@ -194,7 +200,9 @@ The table contains information about all responses to your study. The box at the
 
 .. _box_above_ind_resp_table:
 
-When you click on a response row in the table, details about that response are updated in the box above the table as well as in the "Response details" box at the bottom-right of the page. The bottom-left the page contains options for downloading video and data from this particular response, and for viewing/creating feedback for the family (see section :ref:`"Leaving feedback" <leaving_feedback>`).
+When you click on a response row in the table, details about that response are updated in the box above the table as well as in the "Response details" box at the bottom-right of the page. The bottom-left the page shows information about the response's tally status, and contains options for downloading video and data from this particular response, and for viewing/creating feedback for the family (see section :ref:`"Leaving feedback" <leaving_feedback>`).
+
+.. TO DO: update this screenshot with one that (1) has the tallied status box and (2) has video files (from staging/production)
 
 .. image:: _static/img/view_individual_responses_3.png
     :alt: View individual responses table.
@@ -212,8 +220,10 @@ The "Download response" box allows you to download the data from that particular
 Using the Individual Responses table
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The table contains the following information about each response: 
+The table contains the following information about each response:
 
+- **Tallied/preview status**: (First column, no heading). "P" for preview responses. All other responses show either a green checkmark (tallied) or red X (untallied). See :ref:`Tallied and untallied responses <tallied_response_status>`.
+- **Tally Settlement**: (Second column, no heading). An open lock icon and the number of days left to change the response's tallied status, or a closed lock icon if it can no longer be changed. This column will appear starting on January 1, 2027. See :ref:`The 2-week window for changing tallied status <tally_settlement>`.
 - **Child ID**: Child's hashed (study-specific) ID and first name.
 - **Response ID**
 - **Date**: The date/time when the response was first created, in Coordinated Universal Time (UTC).
@@ -231,53 +241,25 @@ The last three columns in the list above ("Payment Status", "Session Status", "S
 
 The "Search" bar at the top-right of the table will search *all* of the text values in the table, including dates/times and drop-down values, and display any rows that contain a match. The search is case-insensitive and will match partial strings. For example, searching for "john" will match "John", "john", "Johnson", etc.
 
-You may want to narrow down your search to a specific column. For most columns, you can filter the responses for specific values using the input boxes at the bottom of the column. For "Child ID", "Response ID", and "Time Elapsed", you can start typing and the responses will be filtered based on any partial matches. For "Date", you can click on the empty box to bring up the built-in date range options, or enter a custom date range (select the "None" option to remove the filter). For "Exit Frame Status", "Payment Status", and "Session Status", you can filter using the drop-down options (select the first empty option in the drop-down to remove the filter).
+You may want to narrow down your search to a specific column. For most columns, you can filter the responses for specific values using the input boxes at the bottom of the column. For "Child ID", "Response ID", and "Time Elapsed", you can start typing and the responses will be filtered based on any partial matches. For "Date", you can click on the empty box to bring up the built-in date range options, or enter a custom date range (select the "None" option to remove the filter). For the tallied/preview status, "Tally Settlement", "Exit Frame Status", "Payment Status", "Session Status", and "Star" columns, you can filter using the drop-down options (select the first empty option in the drop-down to remove the filter).
 
 You can combine multiple search/filters, and they will continue to be applied until you delete or un-select them. The text below the table that tells you your total number of responses will also remind you whenever you are searching/filtering your responses.
+
+.. TO DO: update this screenshot with one containing all table columns and filters
 
 .. image:: _static/img/individual_responses_table_filtered.png
     :alt: Text beneath the individual responses table that says "Showing 1 to 8 of 8 entries (filtered from 40 total entries)."
 
 Similarly, the :ref:`box above the table <box_above_ind_resp_table>` will remind you which response is currently selected. This is useful since the selected response might not be visible if you have searched/filtered the responses.
 
-There is no way to search on or filter for Preview status or Star column values. However, you can sort the table according to these column values to get e.g. all of the Starred or preview responses at the top of the table.
+You can also sort the table according to the tallied/preview status and Star column values to get e.g. all of the starred or preview responses at the top of the table. Sorting by the "Tally Settlement" column puts the responses that will settle soonest at the top of the table.
+
+.. TO DO: update this screenshot with one that shows tally settlement column and sorting on tally settlement
 
 .. image:: _static/img/individual_responses_table_sorted.png
     :alt: Individual responses table sorting on the preview and star columns.
 
 Click on the column header to sort the table by that column. Clicking once will sort in ascending order, clicking again will sort in descending order, and clicking a third time will un-sort. The column that is currently sorted will have a small arrow next to the column name.
-
-.. _tallied_response_status:
-
-Tallied response status
-~~~~~~~~~~~~~~~~~~~~~~~
-
-If your study has a :ref:`response limit <response_limit>` set, a green checkmark or red X will appear in the same table column as the preview indicator, showing whether each (non-preview) response is **tallied** or **untallied**. 
-
-.. image:: _static/img/individual_responses_tallied_icons.png
-    :alt: Individual responses table showing green checkmark (tallied) and red X (untallied) icons alongside the preview indicator.
-
-When you select a response row, a **"Tallied response status"** box appears beneath the table. Clicking on the tallied/untallied icon will cause the page to scroll down to this box. This box shows:
-
-- Whether the response meets each individual criterion for being tallied (see :ref:`Set a Response Limit <response_limit>` for the full list of criteria).
-- Whether a researcher has manually overridden the automatically-determined tallied/untallied status for this response.
-
-.. image:: _static/img/individual_responses_tallied_details.png
-    :alt: Tallied response status box beneath the Individual Responses table, showing criteria breakdown and override status.
-
-To change the tallied/untallied status for the selected response, click the **"Change tallied status of this response"** button in this box. You will see a pop-up box asking you to confirm the change. The pop-up contents will vary depending on whether the study is internal or external, and whether you are changing to tallied or untallied.
-
-.. image:: _static/img/individual_responses_change_to_untallied.png
-    :alt: Notifications for tally status change.
-
-After you click Update to save the change, a small notification at the bottom of the page will confirm the update, and both the icon in the response row and the tallied/untallied counts above the table will update to reflect the new status. If the change causes the study to reach its response limit (triggering an automatic pause) or causes the count to drop back below the limit, you will also see a notification about this.
-
-.. image:: _static/img/individual_responses_tally_change_confirmation.png
-    :alt: Notifications for tally status change.
-
-.. note::
-
-    If for some reason a tallied status update fails, try refreshing the page to make sure that the data on the page is up-to-date, and then try making the change again. You can change the tallied status of a response any number of times.
 
 .. _leaving_feedback:
 
@@ -286,6 +268,205 @@ Leaving feedback
 
 On the "Individual Responses" page, you can leave feedback to participants. A lot of the motivation and reward families get from participating in research in person is the social interaction and knowledge that a real human appreciates their time and thinks their kid is super interesting. Feedback is essentially meant to approximate that from an online lab! Typically you might include a quick thanks-again, confirmation that everything worked ok (e.g., everything worked great, we can clearly see him looking right and left), some friendly personalized comment about the child/parent, and a response to any questions parents left in the exit survey. Families can see their feedback by going to Studies -> Past studies, but it is not emailed to them, so don't use this for anything where you really need to reach them (e.g., this is not a good way to send a gift card code!). 
 
+.. _tallied_response_status:
+
+Tallied and untallied responses
+-----------------------------------
+
+Every non-preview response to your study is either **tallied** or **untallied**. A tallied response is one that counts as a "real" session on CHS. For example, a family who clicks into your study and then immediately leaves usually should not be tallied. This applies to all studies, whether or not you have set a :ref:`response limit <response_limit>`.
+
+The tallied status of your responses is used to:
+
+- **Determine which responses use points** from your lab's point bank, starting with responses created on January 1, 2027. Each tallied response uses 1 or 2 points (see :ref:`Pricing <pricing>` for details). Untallied responses do not use any points.
+- **Track progress toward your study's response limit**, if you have set one. When the number of tallied responses reaches the :ref:`response limit <response_limit>`, your study will be paused automatically.
+
+CHS sets the tallied status of each response automatically, based on the information that we have about it (see :ref:`Which responses are tallied? <tallied_criteria>`). You can change the tallied status of any individual response. For responses created on or after **January 1, 2027**, you will have **2 weeks** after the response was created to make any changes. After that, the tallied status is **settled** and can no longer be changed (see :ref:`The 2-week window for changing tallied status <tally_settlement>`).
+
+.. important::
+
+    Starting on January 1, 2027, make sure to check the tallied status of your responses regularly during data collection (for instance, once a week), so that you can make any changes before the responses settle.
+
+.. _tallied_criteria:
+
+Which responses are tallied?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A response is automatically tallied if:
+
+.. rst-class:: tallied-criteria-list
+
+- It is not a preview
+- The child is eligible
+
+Responses to external studies are automatically tallied based only on the criteria above. For internal studies (Lookit and jsPsych), a response must also meet these criteria in order to be tallied automatically:
+
+.. rst-class:: tallied-criteria-list
+
+- It is complete
+- It contains a consent frame
+- Its most recent consent ruling is accepted or pending (not rejected)
+
+These automatic criteria will not always get it right, so you may need to change the tallied status of some responses. In general, a response **should be tallied** if:
+
+- The correct child participated
+- The child was eligible for the study
+- The family participated in good faith (i.e. they are not a confirmed spam or fraudulent participant)
+
+This is true even if you are not able to use the response in your analysis, for instance because the child was fussy or there were technical problems.
+
+Here are some common reasons for changing a response's tallied status:
+
+- **Internal studies**: The family left during the final trial, so the response was not marked "complete" and was automatically untallied. If you will compensate the family and/or include this session in your sample, you can change the response to **tallied**.
+- **External, asynchronous studies**: The family did not complete your study. You can change the response to **untallied** (see :ref:`Tallied status for external studies <tallied_external>`).
+- **External, synchronous studies**: The family did not schedule a session. You can change the response to **untallied** (see :ref:`Tallied status for external studies <tallied_external>`).
+- **All studies**: The participant is a confirmed spam or fraudulent participant (see :ref:`Spam prevention <spam_prevention>`). You can change the response to **untallied**.
+
+.. _changing_tallied_status:
+
+Viewing and changing tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+On the :ref:`Individual Responses <individual_responses>` page, a green checkmark or red X appears in the same table column as the preview indicator, showing whether each (non-preview) response is **tallied** or **untallied**.
+
+.. image:: _static/img/individual_responses_tallied_icons.png
+    :alt: Individual responses table showing green checkmark (tallied) and red X (untallied) icons alongside the preview indicator.
+
+When you select a response row, a **"Tallied response status"** box appears beneath the table. Clicking on the tallied/untallied icon will cause the page to scroll down to this box. This box shows:
+
+- Whether the response meets each individual criterion for being tallied (see :ref:`Which responses are tallied? <tallied_criteria>`).
+- Whether a researcher has manually overridden the automatically-determined tallied/untallied status for this response.
+- Whether or not the tally status of the response can still be changed.
+
+.. image:: _static/img/tallied_not_settled.png
+    :alt: Tallied response status box beneath the Individual Responses table, showing criteria breakdown, override status, and whether the tally status can still be changed.
+
+Preview responses are never tallied, and their tallied status can't be changed.
+
+.. image:: _static/img/preview_not_tallied.png
+    :alt: Tallied response status box for a preview response, with a message that preview responses aren't tallied.
+
+To change the tallied/untallied status for the selected response, click the **"Change tallied status of this response"** button in this box. You will see a pop-up box asking you to confirm the change. The pop-up contents will vary depending on whether the study is internal or external, and whether you are changing to tallied or untallied.
+
+.. image:: _static/img/individual_responses_change_to_untallied.png
+    :alt: Notifications for tally status change.
+
+After you click Update to save the change, a small notification at the bottom of the page will confirm the update, and both the icon in the response row and the tallied/untallied counts above the table will update to reflect the new status. If your study has a response limit, and the change causes the study to reach its response limit (triggering an automatic pause) or causes the count to drop back below the limit, you will also see a notification about this.
+
+.. image:: _static/img/individual_responses_tally_change_confirmation.png
+    :alt: Notifications for tally status change.
+
+You can change the tallied status of a response any number of times until it settles.
+
+.. _response_count_summary:
+
+Response Count Summary
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+To see the total number of tallied and untallied responses for your study, click 'View Responses' on your study page and then click the 'Response Count Summary' tab. Preview responses are not included in these totals. For internal studies, the numbers in parentheses show how many of the responses are still waiting for a consent ruling. This page also lists the criteria that are used to tally responses automatically for your study type.
+
+.. SCREENSHOT TODO: Response Count Summary page, ideally for an internal study that has some
+   responses with pending consent.
+    .. image:: _static/img/response_count_summary.png
+    :alt: Response Count Summary page showing the total number of tallied and untallied responses for a study.
+
+.. _tally_settlement:
+
+The 2-week window for changing tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For responses created on or after **January 1, 2027**, you can change the tallied status for **14 days (2 weeks)** after the response was created. Once this window has closed, the response's tallied status is **settled** overnight. The first responses will settle on January 15, 2027. A settled response:
+
+- Keeps the tallied/untallied status that it had when it settled, whether that status was set automatically or by a researcher.
+- Can no longer have its tallied status changed by researchers.
+- Will not change its tallied status for any other reason. For instance, if you make a consent ruling for a response after it has settled, the consent ruling will be saved, but it will not change the response's tallied status.
+
+A response's settled status is final, and it determines whether that response uses points from your lab's point bank. The 2-week window gives you time to review your responses and correct their tallied status, while making sure that the number of points that your lab has used doesn't keep changing long after the sessions took place.
+
+**Responses created before January 1, 2027**
+
+These responses never settle, so you can change their tallied status at any time. Their tallied status does not affect your lab's fees or points. It only affects the progress toward your study's :ref:`response limit <response_limit>`, if you have set one.
+
+**Tally Settlement column**
+
+Starting on January 1, 2027, the :ref:`Individual Responses table <using_the_ind_responses_table>` will have a **Tally Settlement** column, which shows how much time is left to change the tallied status of each response. This is the second column in the table, and it does not have a heading.
+
+- If the response has **not settled yet**, you will see an open lock icon and the number of days left until it settles. If the response will settle tonight, you will see "<1 day". When there are fewer than 3 days left, this text is highlighted in bold amber, so that you can easily find the responses that need your attention soon.
+- If the response **has settled**, you will see a closed lock icon.
+- If there is **no time limit**, you will see a dash. This applies to responses created before January 1, 2027, which never settle, and preview responses, which are never tallied.
+
+Hover your mouse over this column to see the date when a response is expected to settle. You can sort the table by this column to bring the responses that will settle soonest to the top of the table, and filter the table using the "Settled" / "Not settled" drop-down options at the bottom of the column.
+
+For internal studies, if you have any tallied responses that are still awaiting consent review, you will also see a blue info box at the top of the page. This box tells you how many of these responses there are and when the first of them will settle (see :ref:`Responses with pending consent <tally_settlement_pending_consent>`).
+
+.. image:: _static/img/individual_responses.png
+    :alt: Individual Responses page with an info box about a tallied response that is awaiting consent review, and the table showing the Tally Settlement column, with some responses settled and others showing the number of days left until they settle.
+
+When you select a settled response, the "Tallied response status" box beneath the table will show a message that the tallied status of this response has settled and can no longer be changed, instead of the "Change tallied status of this response" button.
+
+.. image:: _static/img/tallied_settled.png
+    :alt: Tallied response status box for a settled response, with a message that the tallied status can no longer be changed.
+
+.. _tally_settlement_pending_consent:
+
+**Responses with pending consent (internal studies)**
+
+For internal studies, responses only appear in the Individual Responses table once you have accepted their consent in the :ref:`Consent Manager <coding-consent>`. However, responses that are still waiting for a consent ruling are counted as tallied (as long as they meet the other criteria), and if a response's consent is still pending when it settles, **it will settle as tallied**. This means that it's important to review consent for all responses within 2 weeks, so that any responses with rejected consent are untallied before they settle.
+
+If your study has any unsettled responses that are counted as tallied and are still waiting for a consent ruling, you will see a message at the top of the Individual Responses page, telling you how many of these responses there are and when the first of them will settle. This message turns yellow when there are fewer than 3 days left before the first of these responses settles. Click the "Review consent" link in this message to go to the Consent Manager.
+
+The number of responses with pending consent is also shown at the top left of the Individual Responses page. Click the "See consent manager" button to review them. The Consent Manager shows you how your ruling will affect each response's tallied status (see :ref:`Consent rulings and tallied status <consent_tallied_status>`).
+
+.. _tallied_external:
+
+Tallied status for external studies
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For external studies, CHS creates a new response every time a family clicks the "Participate now" or "Schedule a time to participate" button for your study. CHS doesn't know what happens after the family leaves the CHS website, so all of these responses are tallied automatically (as long as the child is eligible). This means that **you will need to compare the responses on CHS with the records from your own study or scheduling platform**, and change any responses that did not result in a session to **untallied**.
+
+To make this easier, CHS adds the child's hashed ID and the response ID to your study URL when the family clicks the button (see :ref:`Study URL <study-url>`). If you capture these values on your study or scheduling platform, you can match each record on your platform with the corresponding CHS response. If you don't capture these values, you may be able to match your records with CHS responses based on the response dates/times instead (keep in mind that the "Date" column on CHS is shown in UTC).
+
+**Asynchronous (unmoderated) studies**
+
+If the family did not complete your study, you can change the response to **untallied**.
+
+**Synchronous (scheduled) studies**
+
+For scheduled studies, CHS creates a response when the family clicks the "Schedule a time to participate" button, whether or not they actually book an appointment. You should check which of these responses resulted in a scheduled session, and change the response to **untallied** if the family did not schedule a session. For instance, the family may have looked at your scheduling page and decided not to book a session, or they may have clicked the button more than once and only booked a single session.
+
+Because responses :ref:`settle 2 weeks after they are created <tally_settlement>`, you will often need to set the tallied status of a response *before* the scheduled session takes place. That's OK! For scheduled studies, the tallied status should reflect whether CHS successfully matched a participant with your study (i.e. the family scheduled a session), not what happened during the session itself. So a response that resulted in a scheduled session should stay tallied, even if the session doesn't go as planned (e.g. the child was fussy, there were technical problems, or you can't use the data in your analysis).
+
+The exceptions are:
+
+- **No-shows**: The family did not attend their scheduled session (and did not reschedule).
+- **Spam or fraudulent participants**: You have confirmed that the participant is not genuine (see :ref:`Spam prevention <spam_prevention>`).
+
+If you find out about a no-show or spam participant before the response settles, you can change it to **untallied** yourself. If the response has already settled, please contact us (see :ref:`Problems or concerns about tallied status <tallied_problems>`).
+
+.. tip::
+
+    You can use the optional :ref:`Session Status column <using_the_ind_responses_table>` to keep track of which responses resulted in a scheduled session. For example, you could mark each response as "Scheduled" once you have matched it with an appointment in your scheduling platform, and then filter the table to find responses with a blank Session Status that still need to be checked. Remember that the Session Status column is just for your own records: it does not change the tallied status of the response.
+
+.. SCREENSHOT TODO: Individual Responses table for an external, synchronous study, showing a
+   mix of tallied/untallied responses, and the Session Status column being used to track which responses resulted in a scheduled session.
+    .. image:: _static/img/individual_responses_external_sync_tallied.png
+    :alt: Individual responses table for a scheduled external study, showing tallied and untallied responses alongside the Session Status column.
+
+.. _tallied_problems:
+
+Problems or concerns about tallied status
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If a tallied status update fails, try refreshing the page to make sure that the data on the page is up-to-date, and then try making the change again.
+
+If you think that a response has settled with the wrong tallied status, please contact staff in the #tech-support channel on Slack or email support@childrenhelpingscience.com. For instance, this might happen if:
+
+- A family did not attend a scheduled session that took place more than 2 weeks after they clicked the "Schedule a time to participate" button.
+- You confirmed that a participant was a spam or fraudulent participant after their response had already settled.
+- A response settled before you were able to make a consent ruling.
+
+Please include your study name, the response ID(s), and a brief explanation of why the tallied status should be changed. CHS staff will review your request.
+
+You are also welcome to contact us on Slack or by email if you have any other questions or concerns about tallied status, points, or the 2-week window for changing tallied status.
 
 Structure of JSON response data
 -----------------------------------
