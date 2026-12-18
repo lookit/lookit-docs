@@ -18,6 +18,11 @@ img {
   margin-bottom: 2em;
 }
 
+/* The theme removes the bottom margin from centered images. This adds it back, matching the space below paragraphs. */
+.rst-content img.lookit-image-space-below {
+  margin-bottom: 24px;
+}
+
 .rst-content li {
   padding-bottom: 1em;
 }
