@@ -89,7 +89,7 @@ Labs that run lots of studies on CHS are eligible for a discount in the form of 
      - Studies
      - Points included
      - Additional points
-   * - | Unlimited 
+   * - | Unlimited-studies 
        | Membership
      - | $10,207/year 
        | (or $1,021/month)
