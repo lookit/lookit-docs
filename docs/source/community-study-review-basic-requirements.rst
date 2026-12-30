@@ -3,7 +3,7 @@
 Basic review requirements
 ==========================
 
-To accomodate the growing research community and meet the needs of different
+To accommodate the growing research community and meet the needs of different
 kinds of studies, external studies (Bring-your-own Study Link, Bring-your-own Meeting)
 will be expedited for posting, but must still meet some basic requirements in 
 order to be approved. If you have questions about any of these

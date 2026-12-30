@@ -141,7 +141,7 @@ Activate your virtual environment with:
 C:\path\to\lookit-docs> .\denv\Scripts\activate
 ```
 
-If you've successfully activated your virtual environment, you should see the name of your virtual enviroment appear in parentheses in your command/terminal:
+If you've successfully activated your virtual environment, you should see the name of your virtual environment appear in parentheses in your command/terminal:
 
 ```
 (denv) C:\path\to\lookit-docs>

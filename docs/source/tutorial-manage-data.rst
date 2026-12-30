@@ -116,7 +116,7 @@ When you go to the `Experimenter "Manage Studies" page on the staging site <http
 .. image:: _static/img/tutorial/tutorial_buttons_no_access.png
     :alt: Study detail buttons with no researcher access.
 
-**In the Slack #tutorial channel, post a request for access to the "Apples to oranges" study and we'll add you as a researcher**. Once you've been added as a researcher on this study, you will see see the "Message Participants" and "Review Consent" buttons in the menu:
+**In the Slack #tutorial channel, post a request for access to the "Apples to oranges" study and we'll add you as a researcher**. Once you've been added as a researcher on this study, you will see the "Message Participants" and "Review Consent" buttons in the menu:
 
 .. image:: _static/img/tutorial/tutorial_buttons_after_access.png
     :alt: Study detail buttons with researcher access.

@@ -10,7 +10,7 @@ Overview
 
 Option 1: 
 ~~~~~~~~~~~~~~
-For a full local development setup, we will need to install *both* the the Django app
+For a full local development setup, we will need to install *both* the Django app
 (``lookit-api``) and the Ember app (``ember-lookit-frameplayer``), tell
 them how to talk to each other, and run both of those servers locally.
 
