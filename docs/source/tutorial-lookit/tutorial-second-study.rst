@@ -280,7 +280,7 @@ Then make sure to also add "video-preview" to your ``sequence``. You can put thi
 
    Putting a frame at the start of the ``sequence`` is a good way to quickly keep previewing it, but it won't work if the frame is displayed full-screen. That's because web browsers won't let websites make themselves fullscreen without a "user interaction event," like clicking on a button. Whenever you switch into full-screen mode, the frame beforehand needs to have a "next" button or similar. 
    
-   To rapidly preview a full-screen frame, just put it second in your ``sequence``, after e.g. a text frame that doesn't require you do do anything but click Next.
+   To rapidly preview a full-screen frame, just put it second in your ``sequence``, after e.g. a text frame that doesn't require you to do anything but click Next.
 
 
 5. Instructions

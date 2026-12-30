@@ -184,6 +184,6 @@ during testing:
 
    ngrok http https://localhost:8000
    
-Then, based on the the assigned URL, you will need to manually edit the webhook on the 
+Then, based on the assigned URL, you will need to manually edit the webhook on the 
 dev environment of Pipe to send the ``video_copied_s3`` event to (for example) 
 ``https://8b48ad70.ngrok.io/exp/renamevideo/``.
