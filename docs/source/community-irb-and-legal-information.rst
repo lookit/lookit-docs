@@ -114,7 +114,7 @@ How consent and assent work
 
 The consent process on CHS is fairly standardized by design, to reduce the mental load on families. Parents consent by recording a verbal statement of consent after reviewing a document.
 
-Information about what the consent page looks like to parents, and how to customize it, is available in the Lookit EFP documentation :ref:`here <elf:exp-lookit-video-consent>`  and in the CHS jsPsych documentation `here <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-consent>`__. You can see the available templates for the consent document `here <https://github.com/lookit/research-resources/tree/master/Legal>`__. Essentially you will supply pieces of text that will be substituted into the template.
+Information about what the consent page looks like to parents, and how to customize it, is available in the Lookit EFP documentation :ref:`here <elf:exp-lookit-video-consent>`  and in the CHS jsPsych documentation `here <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-consent/>`__. You can see the available templates for the consent document `here <https://github.com/lookit/research-resources/tree/master/Legal>`__. Essentially you will supply pieces of text that will be substituted into the template.
 
 If you are testing older children and need to collect assent in addition, you will use the Lookit
 :ref:`assent page <elf:exp-lookit-video-assent>`, which is less standardized at this point. 

@@ -77,7 +77,7 @@ Step 3: Add a video config trial
 
 That was fun! But this isn't a very realistic or useful experiment. Now let's add a video configuration trial. This trial type is used for setting up the participant's webcam and mic. It is *required* before doing any kind of webcam display or recording during the experiment, so most experiments will include this trial early on in the jsPsych "timeline" (trial sequence). 
 
-Let's create a "video_config" trial using the custom `CHS video config plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-configuration>`__. 
+Let's create a "video_config" trial using the custom `CHS video config plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-config/>`__. 
 
 .. code:: javascript
 
@@ -116,7 +116,7 @@ Step 4: Add a video consent trial
 
 Like the video config trial, CHS studies almost always include a video consent trial. Let's add that after the video config trial. 
 
-The video consent trial uses a custom CHS plugin. It requires more parameters than we've needed so far, because this trial must contain a number of details about the experiment. Here we're adding a video consent trial with all of the required parameters, but there are some optional parameters you can change as well. See our CHS jsPsych documentation about the CHS Record package's `VideoConsentPlugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-consent>`__ for more information about the required and optional parameters.
+The video consent trial uses a custom CHS plugin. It requires more parameters than we've needed so far, because this trial must contain a number of details about the experiment. Here we're adding a video consent trial with all of the required parameters, but there are some optional parameters you can change as well. See our CHS jsPsych documentation about the CHS Record package's `VideoConsentPlugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-consent/>`__ for more information about the required and optional parameters.
 
 Here's the full code, including the new video consent trial:
 
@@ -213,13 +213,13 @@ We now have a bare-bones CHS experiment structure: webcam/mic configuration, vid
 
 We'll start by adding session recording that starts before our hello world trial and ends immediately afterwards. To do this, we need to make a few changes: 
 
-1. Add a "start recording" trial using the ``StartRecordPlugin`` from the `CHS Record package <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#session-recording>`__.
+1. Add a "start recording" trial using the ``StartRecordPlugin`` from the `CHS Record package <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/session-recording/>`__.
 
     .. code:: javascript
 
         const start_rec = { type: chsRecord.StartRecordPlugin };
 
-2. Add a "stop recording" trial using the ``StopRecordPlugin`` from the `CHS Record package <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#session-recording>`__.
+2. Add a "stop recording" trial using the ``StopRecordPlugin`` from the `CHS Record package <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/session-recording/>`__.
 
     .. code:: javascript
 
@@ -396,7 +396,7 @@ Keep in mind that our internal CHS jsPsych experiment runner offers a limited se
 Bonus: Translate your experiment into another language
 -------------------------------------------------------
 
-Did you know that CHS offers translation options for several languages? By default, all of the "hard-coded" text in our custom CHS jsPsych plugins is presented in English, but you can change this using the optional ``locale`` parameter. This parameter is available in both the `CHS Record <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#parameters-available-in-all-plugins>`__ plugins/extensions and the `CHS Surveys <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/surveys/#parameters-available-in-all-plugins>`__ plugins.
+Did you know that CHS offers translation options for several languages? By default, all of the "hard-coded" text in our custom CHS jsPsych plugins is presented in English, but you can change this using the optional ``locale`` parameter. This parameter is available in both the `CHS Record <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/common-parameters/>`__ plugins/extensions and the `CHS Surveys <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/surveys/#parameters-available-in-all-plugins>`__ plugins.
 
 Keep in mind that this ``locale`` parameter only affects the "hard-coded" text that is built in to our CHS plugins and extensions. It will not affect any of the text that you can already set with a parameter, e.g. the text that you provide for the video consent plugin. 
 
