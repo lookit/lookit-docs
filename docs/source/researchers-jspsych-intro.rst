@@ -165,27 +165,27 @@ Current version: 9.0.0 (`see changelog <https://github.com/lookit/lookit-jspsych
 
 .. rst-class:: jspsych-plugins-extensions
 
-- `Start session recording plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#session-recording>`__
+- `Start session recording plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/session-recording/#start-recording-plugin>`__
 
   - ``chsRecord.StartRecordPlugin``
 
-- `Stop session recording plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#session-recording>`__
+- `Stop session recording plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/session-recording/#stop-recording-plugin>`__
 
   - ``chsRecord.StopRecordPlugin``
 
-- `Trial recording extension <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#trial-recording-extension>`__
+- `Trial recording extension <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/trial-recording/>`__
 
   - ``chsRecord.TrialRecordExtension``
 
-- `Video assent plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-assent-plugin>`__
+- `Video assent plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-assent/>`__
 
   - ``chsRecord.VideoAssentPlugin``
 
-- `Video config plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-configuration-plugin>`__
+- `Video config plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-config/>`__
 
   - ``chsRecord.VideoConfigPlugin``
 
-- `Video consent plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/#video-consent-plugin>`__
+- `Video consent plugin <https://lookit.readthedocs.io/projects/chs-jspsych/en/latest/record/pages/video-consent/>`__
 
   - ``chsRecord.VideoConsentPlugin``
 
