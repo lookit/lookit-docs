@@ -53,7 +53,7 @@ Let’s take a deeper look at the ``component.js`` file:
        layout: layout,
        frameSchemaProperties: {
             // define configurable parameters of your frame here in valid JSON Schema format.
-            // See http://json-schema.org/latest/json-schema-validation.html#rfc.section.5
+            // See https://json-schema.org/draft-07/json-schema-validation
             // for what forms of validation are available. The frame configuration - i.e. the
             // object in the study JSON that defines a frame of this type - will be validated
             // against a JSON Schema {type: 'object', properties: frameSchemaProperties}.

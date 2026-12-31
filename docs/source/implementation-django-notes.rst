@@ -87,7 +87,7 @@ This means that Guardian can have a severe performance impact on queries
 where you check object-level permissions. It will cause a double join
 through Django’s ContentType table. If this becomes non-performant you
 can switch to using `direct foreign
-keys <https://django-guardian.readthedocs.io/en/stable/userguide/performance.html#direct-foreign-keys>`__.
+keys <https://django-guardian.readthedocs.io/en/stable/userguide/performance/#direct-foreign-keys>`__.
 
 
 
