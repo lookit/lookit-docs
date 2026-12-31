@@ -143,7 +143,7 @@ You are responsible for hosting your study stimuli online somewhere. You have a 
 Directory structure
 ---------------------
 
-For convenience, many Lookit experiment frames use an `expand-assets mixin <https://lookit.readthedocs.io/projects/frameplayer/en/latest/mixins/expand-assets-doc.html>`_ that allows you to define a base
+For convenience, many Lookit experiment frames use an `expand-assets mixin <https://lookit.readthedocs.io/projects/frameplayer/en/latest/mixins/expand-assets.html>`_ that allows you to define a base
 directory (``baseDir``) as part of the frame definition, so that instead
 of providing full paths to your stimuli (including multiple file
 formats) you can give relative paths and specify the audio and/or video
